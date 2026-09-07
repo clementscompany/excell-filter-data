@@ -10,6 +10,7 @@
     "format": "prettier --write .",
     "lint": "eslint --cache .",
     "test": "node --test",
+    "test:integracao": "node ./scripts/test-integracao.mjs",
     "seed:arquivos": "node ./scripts/seed-arquivos.mjs",
     "start": "electron-vite preview",
     "dev": "electron-vite dev",
